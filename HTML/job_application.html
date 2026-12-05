@@ -257,3 +257,49 @@
         <p>Thank you for your interest in joining our company.</p>
         <p>Created by Sojib Chandra Roy</p>
     </center>
+
+
+    <script>
+
+        const coverLetter = document.getElementById("coverLetter");
+        const characterCount = document.getElementById("characterCount");
+
+        const resume = document.getElementById("resume");
+        const jobForm = document.getElementById("jobForm");
+
+        coverLetter.addEventListener("input", function () {
+            characterCount.textContent =
+                coverLetter.value.length + " / 1000 characters";
+        });
+
+        resume.addEventListener("change", function () {
+            const file = resume.files[0];
+
+            if (file && file.size > 5 * 1024 * 1024) {
+                alert("Please choose a file smaller than 5 MB.");
+                resume.value = "";
+            }
+        });
+
+        jobForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            if (jobForm.reportValidity()) {
+                alert("Your application form is complete. A backend is needed to submit and save it.");
+            }
+        });
+
+        jobForm.addEventListener("reset", function () {
+            setTimeout(function () {
+                characterCount.textContent = "0 / 1000 characters";
+            }, 0);
+        });
+
+        document.getElementById("dob").max =
+            new Date().toISOString().split("T")[0];
+
+    </script>
+
+</body>
+
+</html>
