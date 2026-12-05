@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+
+    <center>
+        <img src="../img/1.jpg" alt="Company Logo" width="1000">
+
+        <h1>Job Application Form</h1>
+        <p>Please fill out the form below to apply for a job.</p>
+    </center>
+
+    <hr>
+
+    <table align="center" width="80%">
+        <tr>
+            <td>
+
+                <form id="jobForm" action="#" method="post" enctype="multipart/form-data">
+
+                    <fieldset>
+                        <legend><h2>Personal Information</h2></legend>
+
+                        Full Name:
+                        <br>
+                        <input type="text" name="fullname" minlength="3" required>
+                        <br><br>
+
+                        Email Address:
+                        <br>
+                        <input type="email" name="email" required>
+                        <br><br>
+
+                        Phone Number:
+                        <br>
+                        <input type="tel" name="phone" pattern="[+]?[0-9 ()-]{7,20}" required>
+                        <br><br>
+
+                        Date of Birth:
+                        <br>
+                        <input type="date" name="dob" id="dob" required>
+                        <br><br>
+
+                        Gender:
+                        <br>
+                        <input type="radio" name="gender" value="Male" required> Male
+                        <input type="radio" name="gender" value="Female"> Female
+                        <input type="radio" name="gender" value="Other"> Other
+                        <br><br>
+
+                        Marital Status:
+                        <br>
+                        <select name="marital_status">
+                            <option value="">Select Status</option>
+                            <option>Single</option>
+                            <option>Married</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                        <br><br>
+
+
