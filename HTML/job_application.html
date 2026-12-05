@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,7 +25,9 @@
                 <form id="jobForm" action="#" method="post" enctype="multipart/form-data">
 
                     <fieldset>
-                        <legend><h2>Personal Information</h2></legend>
+                        <legend>
+                            <h2>Personal Information</h2>
+                        </legend>
 
                         Full Name:
                         <br>
@@ -64,4 +66,94 @@
                         </select>
                         <br><br>
 
+                        Nationality:
+                        <br>
+                        <select name="nationality">
+                            <option value="">Select Nationality</option>
+                            <option>Bangladeshi</option>
+                            <option>Indian</option>
+                            <option>Other</option>
+                        </select>
+                        <br><br>
 
+                        Present Address:
+                        <br>
+                        <textarea name="address" rows="4" cols="40"></textarea>
+
+                    </fieldset>
+
+                    <br>
+
+                    <fieldset>
+                        <legend>
+                            <h2>Job Information</h2>
+                        </legend>
+
+                        Position Applied For:
+                        <br>
+                        <select name="position" required>
+                            <option value="">Select Position</option>
+                            <option>Web Developer</option>
+                            <option>Software Engineer</option>
+                            <option>Data Analyst</option>
+                            <option>Data Scientist</option>
+                            <option>Machine Learning Engineer</option>
+                            <option>UI/UX Designer</option>
+                            <option>Other</option>
+                        </select>
+                        <br><br>
+
+                        Employment Type:
+                        <br>
+                        <input type="radio" name="employment" value="Full Time" required> Full Time
+                        <input type="radio" name="employment" value="Part Time"> Part Time
+                        <input type="radio" name="employment" value="Internship"> Internship
+                        <input type="radio" name="employment" value="Remote"> Remote
+                        <br><br>
+
+                        Experience Level:
+                        <br>
+                        <input type="radio" name="experience" value="Entry Level" required> Entry Level
+                        <input type="radio" name="experience" value="Mid Level"> Mid Level
+                        <input type="radio" name="experience" value="Senior Level"> Senior Level
+                        <br><br>
+
+                        Expected Salary:
+                        <br>
+                        <input type="number" name="salary" min="0" step="500">
+                        <br><br>
+
+                        Available Start Date:
+                        <br>
+                        <input type="date" name="start_date" required>
+                        <br><br>
+
+                        Preferred Work Mode:
+                        <br>
+                        <select name="work_mode">
+                            <option value="">Select Work Mode</option>
+                            <option>On-site</option>
+                            <option>Hybrid</option>
+                            <option>Remote</option>
+                        </select>
+
+                    </fieldset>
+
+                    <br>
+
+                    <fieldset>
+                        <legend>
+                            <h2>Educational Information</h2>
+                        </legend>
+
+                        Highest Degree:
+                        <br>
+                        <select name="degree" required>
+                            <option value="">Select Degree</option>
+                            <option>High School Diploma</option>
+                            <option>Diploma</option>
+                            <option>Bachelor's Degree</option>
+                            <option>Master's Degree</option>
+                            <option>Doctorate</option>
+                        </select>
+                        <br><br>
