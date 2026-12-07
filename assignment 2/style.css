@@ -5,3 +5,13 @@ body {
     padding: 20px;
     font-family: Arial, sans-serif;
 }
+
+/* Main table styling */
+.main-table {
+    width: 1240px;
+    margin: 0 auto; /* Centers the table on the page */
+    background-color: #ffffff;
+    border: 1px solid #000000;
+    border-spacing: 12px; /* Replaces cellspacing="12" */
+}
+
