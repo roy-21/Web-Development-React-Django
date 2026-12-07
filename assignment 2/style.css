@@ -39,3 +39,17 @@ body {
     height: 100px;
     background-color: lightyellow;
 }
+/* Header Section */
+.header-section {
+    height: 100px;
+    background-color: lightyellow;
+}
+
+/* Side Bar Section */
+.sidebar-section {
+    width: 300px;
+    height: 400px;
+    background-color: #75635E;
+    color: #ffffff; /* Makes text readable on dark background */
+}
+
