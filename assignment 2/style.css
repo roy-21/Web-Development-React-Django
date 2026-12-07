@@ -27,3 +27,10 @@ body {
     height: 100px;
     background-color: lightblue;
 }
+
+/* Navigation Section */
+.nav-section {
+    height: 50px;
+    background-color: lightgreen;
+}
+
