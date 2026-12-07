@@ -22,3 +22,8 @@ body {
     text-align: center; /* Replaces align="center" */
 }
 
+/* Logo Section */
+.logo-section {
+    height: 100px;
+    background-color: lightblue;
+}
