@@ -3,47 +3,52 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Layout Structure</title>
+    <!-- আলাদা ফোল্ডারের style.css লিংক করা হয়েছে -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body bgcolor="#f4f4f4">
-    <table border="1" width="1240" align="center" cellspacing="12" cellpadding="15" bgcolor="#ffffff">
-        <!--logo section-->
+<body>
+    <table class="main-table">
+        <!-- Logo Section -->
         <tr>
-            <td colspan="2" align="center" height="100" bgcolor="lightblue">
+            <td colspan="2" class="logo-section">
                 <h2>Logo</h2>
             </td>
         </tr>
 
-        <!--Navigation section-->
-
+        <!-- Navigation Section -->
         <tr>
-            <td colspan="2" align="center" height="50" bgcolor="lightgreen">
+            <td colspan="2" class="nav-section">
                 <h3>Navigation</h3>
             </td>
         </tr>
 
-        <--header section-->
-            <tr>
-                <td colspan="2" align="center" height="100" bgcolor="lightyellow">
-                    <h3>Header</h3>
-            </tr>
-            
-        <!--main content section(side bar + body area)-->
-
+        <!-- Header Section -->
         <tr>
-            <td width="300" height="400" bgcolor="75635E">
-                <h3 align="center">Side Bar</h3>
-            </td>
-            <td width="940" height="400" bgcolor="lightgray">
-                <h3 align="center">Body Area</h3>
+            <td colspan="2" class="header-section">
+                <h3>Header</h3>
             </td>
         </tr>
 
-        <!-- footer section -->
-
+        <!-- Main Content Section (Side Bar + Body Area) -->
         <tr>
-            <td colspan="2" align="center" height="50" bgcolor="2491BD">
-                <h3 align="center">Footer</h3>
+            <td class="sidebar-section">
+                <h3>Side Bar</h3>
+            </td>
+            <td class="body-section">
+                <h3>Body Area</h3>
             </td>
         </tr>
+
+        <!-- Footer Section -->
+        <tr>
+            <td colspan="2" class="footer-section">
+                <h3>Footer</h3>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
