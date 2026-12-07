@@ -21,6 +21,7 @@ body {
     border: 1px solid #000000;
     padding: 15px;
     text-align: center;
+    vertical-align: top;
 }
 
 /* Logo section */
@@ -47,6 +48,42 @@ body {
     height: 400px;
     background-color: #75635E;
     color: #ffffff;
+    text-align: left;
+}
+
+/* Sidebar headings */
+.sidebar-section h3,
+.sidebar-section h4 {
+    text-align: center;
+}
+
+/* Sidebar links */
+.sidebar-section a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Sidebar list */
+.sidebar-section ul {
+    text-align: left;
+    padding-left: 25px;
+}
+
+/* Sidebar search input */
+.sidebar-section input {
+    width: 85%;
+    padding: 6px;
+}
+
+/* Sidebar search button */
+.sidebar-section button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+/* Sidebar separator */
+.sidebar-section hr {
+    margin: 15px 0;
 }
 
 /* Body area section */
