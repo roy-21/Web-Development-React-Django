@@ -6,55 +6,128 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="A simple webpage layout using HTML table structure.">
+    <meta name="description" content="A simple website layout using HTML table structure.">
+    <meta name="theme-color" content="#f4f4f4">
 
     <title>Layout Structure</title>
 
+    <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <table class="main-table">
+    <table class="main-table" title="Main Website Layout">
 
-        <!-- Logo Section -->
-        <tr>
-            <td colspan="2" class="logo-section">
-                <h2>Logo</h2>
-            </td>
-        </tr>
+        <caption>
+            <strong>Website Layout Structure</strong>
+        </caption>
 
-        <!-- Navigation Section -->
-        <tr>
-            <td colspan="2" class="nav-section">
-                <h3>Navigation</h3>
-            </td>
-        </tr>
+        <thead>
 
-        <!-- Header Section -->
-        <tr>
-            <td colspan="2" class="header-section">
-                <h3>Header</h3>
-            </td>
-        </tr>
+            <!-- Logo Section -->
+            <tr>
+                <td colspan="2" class="logo-section" id="logo">
+                    <h2>Logo</h2>
+                    <small>Website Logo Area</small>
+                </td>
+            </tr>
 
-        <!-- Main Content Section -->
-        <tr>
-            <td class="sidebar-section">
-                <h3>Side Bar</h3>
-            </td>
+            <!-- Navigation Section -->
+            <tr>
+                <td colspan="2" class="nav-section" id="navigation">
+                    <h3>Navigation</h3>
 
-            <td class="body-section">
-                <h3>Body Area</h3>
-            </td>
-        </tr>
+                    <p>
+                        <span>Home</span> |
+                        <span>About</span> |
+                        <span>Services</span> |
+                        <span>Contact</span>
+                    </p>
+                </td>
+            </tr>
 
-        <!-- Footer Section -->
-        <tr>
-            <td colspan="2" class="footer-section">
-                <h3>Footer</h3>
-            </td>
-        </tr>
+            <!-- Header Section -->
+            <tr>
+                <td colspan="2" class="header-section" id="header">
+                    <h3>Header</h3>
+                    <p>Welcome to our website</p>
+                </td>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <!-- Main Content Section -->
+            <tr>
+
+                <!-- Sidebar Section -->
+                <td class="sidebar-section" id="sidebar">
+                    <h3>Side Bar</h3>
+
+                    <p>Sidebar content goes here.</p>
+
+                    <hr>
+
+                    <small>Additional Information</small>
+                </td>
+
+                <!-- Body Area Section -->
+                <td class="body-section" id="main-content">
+                    <h3>Body Area</h3>
+
+                    <p>
+                        This is the main content area of the website.
+                    </p>
+
+                    <p>
+                        <strong>Important:</strong>
+                        Main information goes here.
+                    </p>
+
+                    <hr>
+
+                    <p>
+                        <abbr title="HyperText Markup Language">HTML</abbr>
+                        is used to structure web pages.
+                    </p>
+
+                </td>
+
+            </tr>
+
+        </tbody>
+
+        <tfoot>
+
+            <!-- Footer Section -->
+            <tr>
+                <td colspan="2" class="footer-section" id="footer">
+
+                    <h3>Footer</h3>
+
+                    <p>
+                        <small>
+                            Copyright &copy; 2026 All Rights Reserved.
+                        </small>
+                    </p>
+
+                    <address>
+                        Contact: example@email.com
+                    </address>
+
+                    <p>
+                        <small>
+                            Last Updated:
+                            <time datetime="2026-12-08">December 8, 2026</time>
+                        </small>
+                    </p>
+
+                </td>
+            </tr>
+
+        </tfoot>
 
     </table>
 
