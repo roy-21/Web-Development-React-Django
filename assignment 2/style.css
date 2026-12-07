@@ -53,3 +53,9 @@ body {
     color: #ffffff; /* Makes text readable on dark background */
 }
 
+/* Body Area Section */
+.body-section {
+    width: 940px;
+    height: 400px;
+    background-color: lightgray;
+}
