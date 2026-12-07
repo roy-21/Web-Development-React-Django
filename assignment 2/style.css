@@ -34,3 +34,8 @@ body {
     background-color: lightgreen;
 }
 
+/* Header Section */
+.header-section {
+    height: 100px;
+    background-color: lightyellow;
+}
