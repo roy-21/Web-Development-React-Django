@@ -15,3 +15,10 @@ body {
     border-spacing: 12px; /* Replaces cellspacing="12" */
 }
 
+/* General styling for all table cells */
+.main-table td {
+    border: 1px solid #000000;
+    padding: 15px; /* Replaces cellpadding="15" */
+    text-align: center; /* Replaces align="center" */
+}
+
