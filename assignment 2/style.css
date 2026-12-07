@@ -99,3 +99,7 @@ body {
     background-color: #2491BD;
     color: #ffffff;
 }
+
+.sidebar-section {
+    overflow-wrap: break-word;
+}
