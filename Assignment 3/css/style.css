@@ -200,3 +200,16 @@ nav a.active {
 .sheet {
     background-color: #dfe6e4;
 }
+
+
+.boshonto {
+    color: #fff;
+    background-color: #d11f35;
+}
+
+.victory {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    background-color: #00543e;
+}
