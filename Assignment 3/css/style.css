@@ -71,3 +71,24 @@ header.over-image {
     width: 100%;
     background-color: transparent;
 }
+
+
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a {
+    margin-right: 24px;
+    padding-bottom: 4px;
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a.active {
+    border-bottom: 3px solid #fff;
+}
