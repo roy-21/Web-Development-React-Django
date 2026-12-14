@@ -458,3 +458,30 @@ footer {
         padding-top: 50px;
         padding-bottom: 50px;
     }
+
+    
+    .place-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .big img {
+        height: 330px;
+    }
+
+    .seasons ul {
+        flex-wrap: wrap;
+    }
+
+    .seasons li {
+        flex: 1 1 50%;
+    }
+
+    .victory,
+    .symbols,
+    .trip,
+    .trip:nth-child(even),
+    .contact {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
