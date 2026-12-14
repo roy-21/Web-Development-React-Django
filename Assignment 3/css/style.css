@@ -213,3 +213,17 @@ nav a.active {
     color: #fff;
     background-color: #00543e;
 }
+
+
+
+.victory img {
+    width: 50%;
+}
+
+.victory div {
+    padding: 40px 6%;
+}
+
+.victory p {
+    margin: 15px 0 25px;
+}
