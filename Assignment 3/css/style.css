@@ -377,3 +377,22 @@ form {
     color: #006a4e;
 }
 
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 11px;
+    font-family: inherit;
+    font-size: 17px;
+    background-color: #fff;
+    border: 1px solid #5c7f73;
+    border-radius: 5px;
+}
