@@ -247,3 +247,21 @@ nav a.active {
     margin-top: 15px;
     font-size: 20px;
 }
+
+
+/* about */
+
+.symbols {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 6%;
+}
+
+.symbols img {
+    width: 42%;
+}
+
+.symbols div {
+    flex: 1;
+}
