@@ -171,3 +171,19 @@ nav a.active {
     padding: 30px 18px 40px;
     font-size: 16px;
 }
+
+
+.seasons b {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.grishmo {
+    background-color: #ffc94d;
+}
+
+.borsha {
+    color: #fff;
+    background-color: #1f6f7c;
+}
