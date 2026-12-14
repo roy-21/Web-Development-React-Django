@@ -283,3 +283,20 @@ td {
 .history {
     padding: 0 6% 80px;
 }
+
+
+.event {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.event h3 {
+    width: 240px;
+    flex-shrink: 0;
+    color: #d11f35;
+}
+
+.event p {
+    max-width: 600px;
+}
