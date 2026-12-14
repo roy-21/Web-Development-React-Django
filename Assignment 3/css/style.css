@@ -141,3 +141,17 @@ nav a.active {
     object-fit: cover;
     object-position: bottom;
 }
+
+
+/* the first place is as tall as the other two together */
+.big {
+    grid-row: span 2;
+}
+
+.big img {
+    height: 605px;
+}
+
+.seasons {
+    padding: 0 0 80px;
+}
