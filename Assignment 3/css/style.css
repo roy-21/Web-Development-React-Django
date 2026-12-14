@@ -126,3 +126,18 @@ nav a.active {
 .places {
     padding: 80px 6%;
 }
+
+
+.place-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.place img {
+    height: 230px;
+    margin-bottom: 12px;
+    object-fit: cover;
+    object-position: bottom;
+}
