@@ -320,3 +320,21 @@ td {
 .trip:nth-child(even) {
     flex-direction: row-reverse;
 }
+
+
+.trip img {
+    width: 48%;
+    height: 340px;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.trip div {
+    flex: 1;
+}
+
+.days {
+    margin: 5px 0 12px;
+    font-weight: bold;
+    color: #006a4e;
+}
