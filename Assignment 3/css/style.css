@@ -430,3 +430,31 @@ footer {
     nav a {
         margin-right: 16px;
     }
+
+    
+
+    .hero {
+        align-items: flex-start;
+        height: 800px;
+        padding-top: 130px;
+        /* keep the picture below the text */
+        background-color: #00543e;
+        background-position: 74% bottom;
+        background-size: auto 480px;
+    }
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+
+    .places,
+    .symbols,
+    .trips,
+    .contact {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
