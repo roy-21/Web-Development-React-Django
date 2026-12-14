@@ -265,3 +265,21 @@ nav a.active {
 .symbols div {
     flex: 1;
 }
+
+
+table {
+    width: 100%;
+    margin: 20px 0 30px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px 10px 12px 0;
+    text-align: left;
+    border-bottom: 1px solid #9dbdb2;
+}
+
+.history {
+    padding: 0 6% 80px;
+}
