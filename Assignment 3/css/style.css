@@ -32,3 +32,42 @@ img {
     display: block;
     width: 100%;
 }
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #d11f35;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #a81426;
+}
+
+
+
+/* header */
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px 6%;
+    background-color: #00543e;
+}
+
+/* on the home page the header sits on top of the picture */
+header.over-image {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    background-color: transparent;
+}
