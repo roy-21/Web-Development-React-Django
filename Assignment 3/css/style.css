@@ -92,3 +92,37 @@ nav a:hover,
 nav a.active {
     border-bottom: 3px solid #fff;
 }
+
+
+
+
+/* home */
+
+.hero {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    min-height: 560px;
+    padding: 0 6%;
+    background: #006a4e url("../images/river.svg") no-repeat center / cover;
+}
+
+.hero-text {
+    max-width: 520px;
+    color: #fff;
+}
+
+
+
+.hero-text h1 {
+    font-size: 68px;
+}
+
+.hero-text p {
+    margin: 15px 0 30px;
+    font-size: 21px;
+}
+
+.places {
+    padding: 80px 6%;
+}
