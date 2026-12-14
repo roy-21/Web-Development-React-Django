@@ -227,3 +227,23 @@ nav a.active {
 .victory p {
     margin: 15px 0 25px;
 }
+
+
+
+/* top part of about, services and contact */
+
+.title {
+    padding: 50px 6% 70px;
+    color: #fff;
+    background-color: #00543e;
+}
+
+.title h1 {
+    max-width: 750px;
+}
+
+.title p {
+    max-width: 600px;
+    margin-top: 15px;
+    font-size: 20px;
+}
