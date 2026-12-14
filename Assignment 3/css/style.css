@@ -338,3 +338,22 @@ td {
     font-weight: bold;
     color: #006a4e;
 }
+
+
+
+.best-time {
+    padding: 30px 6% 80px;
+}
+
+
+/* contact */
+
+.contact {
+    display: flex;
+    gap: 80px;
+    padding: 70px 6%;
+}
+
+form {
+    flex: 3;
+}
