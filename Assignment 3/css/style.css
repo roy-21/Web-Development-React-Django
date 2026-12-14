@@ -300,3 +300,23 @@ td {
 .event p {
     max-width: 600px;
 }
+
+
+
+/* services */
+
+.trips {
+    padding: 70px 6% 0;
+}
+
+.trip {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+/* picture goes to the right side on every second trip */
+.trip:nth-child(even) {
+    flex-direction: row-reverse;
+}
