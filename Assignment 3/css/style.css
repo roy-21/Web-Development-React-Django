@@ -369,7 +369,7 @@ form {
     font-size: 26px;
 }
 
-.address p + h2 {
+.address p+h2 {
     margin-top: 35px;
 }
 
@@ -431,7 +431,7 @@ footer {
         margin-right: 16px;
     }
 
-    
+
 
     .hero {
         align-items: flex-start;
@@ -459,7 +459,7 @@ footer {
         padding-bottom: 50px;
     }
 
-    
+
     .place-grid {
         grid-template-columns: 1fr;
     }
@@ -485,3 +485,20 @@ footer {
         align-items: stretch;
         gap: 25px;
     }
+
+
+    .victory img,
+    .symbols img,
+    .trip img {
+        width: 100%;
+    }
+
+    .trip img {
+        height: 230px;
+    }
+
+    .event {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
