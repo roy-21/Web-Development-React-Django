@@ -3,3 +3,12 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+
+body {
+    font-family: "Segoe UI", "Nirmala UI", "Noto Sans Bengali", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #02291e;
+    background-color: #fff;
+}
