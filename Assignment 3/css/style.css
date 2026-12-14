@@ -357,3 +357,22 @@ td {
 form {
     flex: 3;
 }
+
+
+
+.address {
+    flex: 2;
+}
+
+.address h2 {
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.address p + h2 {
+    margin-top: 35px;
+}
+
+.address a {
+    color: #006a4e;
+}
