@@ -44,3 +44,8 @@ function checkDob(dob) {
     if (age > 120) return "Enter a valid date";
     return "";
 }
+
+function checkGender(gender) {
+    if (gender === "") return "Select a gender";
+    return "";
+}
