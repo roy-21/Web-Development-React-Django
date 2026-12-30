@@ -23,5 +23,5 @@ function checkEmail(email) {
 
     if (email === "") return "Email is required";
     if (!pattern.test(email)) return "Enter a valid email";
-    return "";
+    return ""
 }
