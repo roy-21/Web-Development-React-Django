@@ -66,7 +66,7 @@ function checkConfirm(confirm) {
 const checks = {
     name: checkName,
     email: checkEmail,
-    // phone: checkPhone,
+    phone: checkPhone,
     // dob: checkDob,
     // gender: checkGender,
     // password: checkPassword,
