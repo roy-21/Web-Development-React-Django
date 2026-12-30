@@ -6,3 +6,12 @@ const showButton = document.getElementById("showButton");
 
 // Take the saved people from the browser. The first time there is nothing, so use an empty array.
 let people = JSON.parse(localStorage.getItem("registeredPeople")) || [];
+
+// ---------- 1. Validation ----------
+// Each function returns an error message, or "" if the value is correct.
+
+function checkName(name) {
+    if (name === "") return "Name is required";
+    if (name.length < 3) return "Name must be at least 3 characters";
+    if (/[0-9০-৯]/.test(name)) return "Name cannot contain numbers";
+    return "";
