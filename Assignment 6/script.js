@@ -41,6 +41,6 @@ function checkDob(dob) {
     const age = getAge(dob);
     if (age < 0) return "Date cannot be in the future";
     if (age < 13) return "You must be at least 13";
-    if (age > 120) return "Enter a valid date";
+    if (age > 10) return "Enter a valid date";
     return "";
 }
