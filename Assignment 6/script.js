@@ -49,3 +49,9 @@ function checkGender(gender) {
     if (gender === "") return "Select a gender";
     return "";
 }
+
+function checkPassword(password) {
+    if (password === "") return "Password is required";
+    if (password.length < 6) return "Use at least 6 characters";
+    return "";
+}
