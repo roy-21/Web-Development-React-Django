@@ -61,3 +61,14 @@ function checkConfirm(confirm) {
     if (confirm !== getValue("password")) return "Passwords do not match";
     return "";
 }
+
+// Which function checks which field
+const checks = {
+    // name: checkName,
+    // email: checkEmail,
+    // phone: checkPhone,
+    // dob: checkDob,
+    // gender: checkGender,
+    // password: checkPassword,
+    // confirm: checkConfirm
+};
