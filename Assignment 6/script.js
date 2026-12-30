@@ -25,3 +25,12 @@ function checkEmail(email) {
     if (!pattern.test(email)) return "Enter a valid email";
     return "";
 }
+
+function checkEmail(email) {
+    // something @ something . something, with no spaces
+    const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (email === "") return "Email is required";
+    if (!pattern.test(email)) return "Enter a valid email";
+    return "";
+}
