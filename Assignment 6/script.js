@@ -92,3 +92,187 @@ function getValue(id) {
     if (id === "password" || id === "confirm") return value;
     return value.trim();
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//--------------------------------------------------------------------------
+
+
+// // Checks one field, shows the result, and returns true or false
+// function validateField(id) {
+//     const input = document.getElementById(id);
+//     const message = checks[id](getValue(id));
+
+//     document.getElementById(id + "Error").textContent = message;
+//     input.classList.toggle("invalid", message !== "");
+//     input.classList.toggle("valid", message === "");
+//     input.setAttribute("aria-invalid", message !== "");
+
+//     return message === "";
+// }
+
+// // ---------- 3. Live card ----------
+
+// function updateLiveCard() {
+//     const name = getValue("name");
+//     const info = [];
+
+//     if (checkDob(getValue("dob")) === "") info.push(getAge(getValue("dob")) + " years");
+//     if (getValue("gender") !== "") info.push(getValue("gender"));
+
+//     document.getElementById("liveLetter").textContent = name === "" ? "?" : name[0].toUpperCase();
+//     document.getElementById("liveName").textContent = name || "Your name";
+//     document.getElementById("liveEmail").textContent = getValue("email") || "Your email";
+//     document.getElementById("livePhone").textContent = getValue("phone") || "Your phone";
+//     document.getElementById("liveInfo").textContent = info.join(", ") || "Age and gender";
+// }
+
+// // ---------- 4. Registered people ----------
+
+// // localStorage can only keep text, so JSON.stringify turns the array into text
+// function savePeople() {
+//     localStorage.setItem("registeredPeople", JSON.stringify(people));
+// }
+
+// // Makes the card of one person
+// function createCard(person) {
+//     const card = document.createElement("article");
+//     card.className = "person";
+
+//     const title = document.createElement("h3");
+//     title.textContent = person.name;
+//     card.append(title);
+
+//     const lines = [person.email, person.phone, getAge(person.dob) + " years, " + person.gender];
+//     for (const line of lines) {
+//         const p = document.createElement("p");
+//         p.textContent = line;
+//         card.append(p);
+//     }
+
+//     const removeButton = document.createElement("button");
+//     removeButton.type = "button";
+//     removeButton.textContent = "Remove";
+//     removeButton.setAttribute("aria-label", "Remove " + person.name);
+//     removeButton.addEventListener("click", function () {
+//         // Keep everyone except this person
+//         people = people.filter(function (p) {
+//             return p !== person;
+//         });
+//         savePeople();
+//         showPeople();
+//     });
+//     card.append(removeButton);
+
+//     return card;
+// }
+
+// // Clears the list and makes all the cards again from the array
+// function showPeople() {
+//     list.textContent = "";
+//     for (const person of people) {
+//         list.append(createCard(person));
+//     }
+
+//     document.getElementById("count").textContent = people.length;
+//     peopleSection.hidden = people.length === 0;
+// }
+
+// // ---------- 5. Show and hide the passwords ----------
+
+// function setPasswordType(type) {
+//     document.getElementById("password").type = type;
+//     document.getElementById("confirm").type = type;
+
+//     const isHidden = type === "password";
+//     showButton.textContent = isHidden ? "Show" : "Hide";
+//     showButton.setAttribute("aria-label", isHidden ? "Show passwords" : "Hide passwords");
+// }
+
+// showButton.addEventListener("click", function () {
+//     const isHidden = document.getElementById("password").type === "password";
+//     setPasswordType(isHidden ? "text" : "password");
+// });
+
+// // ---------- 6. Events ----------
+
+// for (const id in checks) {
+//     const input = document.getElementById(id);
+
+//     // While typing: update the card, and check again if the field was already checked
+//     input.addEventListener("input", function () {
+//         success.textContent = "";
+//         updateLiveCard();
+
+//         if (input.hasAttribute("aria-invalid")) validateField(id);
+
+//         // A new password can make the confirm field wrong or right
+//         if (id === "password" && getValue("confirm") !== "") validateField("confirm");
+//     });
+
+//     // When the user leaves the field: check it, but only if something was typed
+//     input.addEventListener("blur", function () {
+//         if (getValue(id) !== "") validateField(id);
+//     });
+// }
+
+// form.addEventListener("submit", function (event) {
+//     // Stop the page from reloading
+//     event.preventDefault();
+
+//     // Check every field and remember the first wrong one
+//     let firstWrong = "";
+//     for (const id in checks) {
+//         const isCorrect = validateField(id);
+//         if (!isCorrect && firstWrong === "") firstWrong = id;
+//     }
+
+//     // Stop here if anything is wrong
+//     if (firstWrong !== "") {
+//         success.textContent = "";
+//         document.getElementById(firstWrong).focus();
+//         return;
+//     }
+
+//     // Everything is correct. The password is not shown or saved anywhere.
+//     const person = {
+//         name: getValue("name"),
+//         email: getValue("email"),
+//         phone: getValue("phone"),
+//         dob: getValue("dob"),
+//         gender: getValue("gender")
+//     };
+
+//     console.log("Form data:", person);
+//     people.unshift(person); // put the new person first
+//     savePeople();
+//     showPeople();
+//     success.textContent = "Thank you, " + person.name + "! Your form was submitted.";
+
+//     // Make the form empty again
+//     form.reset();
+//     setPasswordType("password");
+//     for (const id in checks) {
+//         const input = document.getElementById(id);
+//         input.classList.remove("valid", "invalid");
+//         input.removeAttribute("aria-invalid");
+//     }
+//     updateLiveCard();
+// });
+
+// // When the page opens: show the saved people, and update the live card
+// // because the browser may keep old values after a refresh
+// showPeople();
+// updateLiveCard();
