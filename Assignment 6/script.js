@@ -15,3 +15,4 @@ function checkName(name) {
     if (name.length < 3) return "Name must be at least 3 characters";
     if (/[0-9০-৯]/.test(name)) return "Name cannot contain numbers";
     return "";
+}
