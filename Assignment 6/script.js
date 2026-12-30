@@ -65,7 +65,7 @@ function checkConfirm(confirm) {
 // Which function checks which field
 const checks = {
     name: checkName,
-    // email: checkEmail,
+    email: checkEmail,
     // phone: checkPhone,
     // dob: checkDob,
     // gender: checkGender,
