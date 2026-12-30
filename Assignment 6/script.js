@@ -90,5 +90,5 @@ function getValue(id) {
 
     //Spaces can be part of a password, so do not trim those two
     if (id === "password" || id === "confirm") return value;
-    // return value.trim();
+    return value.trim();
 }
