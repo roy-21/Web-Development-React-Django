@@ -82,3 +82,13 @@ function getValue(id) {
     if (id === "password" || id === "confirm") return value;
     return value.trim();
 }
+
+// ---------- 2. Small helpers ----------
+
+function getValue(id) {
+    // const value = document.getElementById(id).value;
+
+    // // Spaces can be part of a password, so do not trim those two
+    // if (id === "password" || id === "confirm") return value;
+    // return value.trim();
+}
