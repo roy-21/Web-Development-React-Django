@@ -67,7 +67,7 @@ const checks = {
     name: checkName,
     email: checkEmail,
     phone: checkPhone,
-    // dob: checkDob,
+    dob: checkDob,
     // gender: checkGender,
     // password: checkPassword,
     // confirm: checkConfirm
