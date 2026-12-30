@@ -37,3 +37,22 @@ for (let i = 0; i <= 50; i++) {
     }
 }
 
+
+
+
+console.log("Sum of odd numbers:", sum);
+
+
+let sum1 = 0;
+
+for (let j = 0; j <= 50; j++) {
+    if (j % 2 === 0) {
+        sum1 = sum1 + j;
+    }
+}
+
+
+
+
+
+
