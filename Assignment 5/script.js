@@ -52,7 +52,5 @@ for (let j = 0; j <= 50; j++) {
 }
 
 
-
-
-
+console.log("Sum of even numbers:", sum1);
 
