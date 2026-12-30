@@ -26,7 +26,7 @@ function checkEmail(email) {
     return "";
 }
 
-function checkEmail(email) {
+function checkEmail(empty) {
     // something @ something . something, with no spaces
     const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
