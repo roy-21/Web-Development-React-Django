@@ -71,4 +71,4 @@ const checks = {
     gender: checkGender,
     password: checkPassword,
     confirm: checkConfirm
-};
+}
