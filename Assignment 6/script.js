@@ -55,3 +55,9 @@ function checkPassword(password) {
     if (password.length < 6) return "Use at least 6 characters";
     return "";
 }
+
+function checkConfirm(confirm) {
+    if (confirm === "") return "Type the password again";
+    if (confirm !== getValue("password")) return "Passwords do not match";
+    return "";
+}
