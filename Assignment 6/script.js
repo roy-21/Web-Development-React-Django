@@ -34,3 +34,6 @@ function checkEmail(email) {
     if (!pattern.test(email)) return "Enter a valid email";
     return "";
 }
+
+function checkDob(dob) {
+    if (dob === "") return "Date of birth is required";
