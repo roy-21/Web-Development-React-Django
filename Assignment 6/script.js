@@ -70,5 +70,5 @@ const checks = {
     dob: checkDob,
     gender: checkGender,
     password: checkPassword,
-    // confirm: checkConfirm
+    confirm: checkConfirm
 };
