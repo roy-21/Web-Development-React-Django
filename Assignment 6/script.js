@@ -98,8 +98,8 @@ function validateField(id) {
     const input = document.getElementById(id);
     const message = checks[id](getValue(id));
 
-//     document.getElementById(id + "Error").textContent = message;
-//     input.classList.toggle("invalid", message !== "");
+    document.getElementById(id + "Error").textContent = message;
+    input.classList.toggle("invalid", message !== "");
 //     input.classList.toggle("valid", message === "");
 //     input.setAttribute("aria-invalid", message !== "");
 
