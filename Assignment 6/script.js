@@ -169,9 +169,9 @@ function showPeople() {
         list.append(createCard(person));
     }
 
-//     document.getElementById("count").textContent = people.length;
-//     peopleSection.hidden = people.length === 0;
-// }
+    document.getElementById("count").textContent = people.length;
+    peopleSection.hidden = people.length === 0;
+}
 
 // // ---------- 5. Show and hide the passwords ----------
 
