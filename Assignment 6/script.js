@@ -184,10 +184,10 @@ function setPasswordType(type) {
     showButton.setAttribute("aria-label", isHidden ? "Show passwords" : "Hide passwords");
 }
 
-// showButton.addEventListener("click", function () {
-//     const isHidden = document.getElementById("password").type === "password";
-//     setPasswordType(isHidden ? "text" : "password");
-// });
+showButton.addEventListener("click", function () {
+    const isHidden = document.getElementById("password").type === "password";
+    setPasswordType(isHidden ? "text" : "password");
+});
 
 // // ---------- 6. Events ----------
 
