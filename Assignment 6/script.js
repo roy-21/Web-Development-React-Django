@@ -199,11 +199,11 @@ for (const id in checks) {
         success.textContent = "";
         updateLiveCard();
 
-//         if (input.hasAttribute("aria-invalid")) validateField(id);
+        if (input.hasAttribute("aria-invalid")) validateField(id);
 
-//         // A new password can make the confirm field wrong or right
-//         if (id === "password" && getValue("confirm") !== "") validateField("confirm");
-//     });
+        // A new password can make the confirm field wrong or right
+        if (id === "password" && getValue("confirm") !== "") validateField("confirm");
+    });
 
 //     // When the user leaves the field: check it, but only if something was typed
 //     input.addEventListener("blur", function () {
