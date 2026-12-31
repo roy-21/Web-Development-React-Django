@@ -122,12 +122,12 @@ function updateLiveCard() {
     document.getElementById("liveInfo").textContent = info.join(", ") || "Age and gender";
 }
 
-// // ---------- 4. Registered people ----------
+// ---------- 4. Registered people ----------
 
-// // localStorage can only keep text, so JSON.stringify turns the array into text
-// function savePeople() {
-//     localStorage.setItem("registeredPeople", JSON.stringify(people));
-// }
+// localStorage can only keep text, so JSON.stringify turns the array into text
+function savePeople() {
+    localStorage.setItem("registeredPeople", JSON.stringify(people));
+}
 
 // // Makes the card of one person
 // function createCard(person) {
