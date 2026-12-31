@@ -93,27 +93,10 @@ function getValue(id) {
     return value.trim();
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-//--------------------------------------------------------------------------
-
-
-// // Checks one field, shows the result, and returns true or false
-// function validateField(id) {
-//     const input = document.getElementById(id);
-//     const message = checks[id](getValue(id));
+// Checks one field, shows the result, and returns true or false
+function validateField(id) {
+    const input = document.getElementById(id);
+    const message = checks[id](getValue(id));
 
 //     document.getElementById(id + "Error").textContent = message;
 //     input.classList.toggle("invalid", message !== "");
