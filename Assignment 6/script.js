@@ -222,12 +222,12 @@ form.addEventListener("submit", function (event) {
         if (!isCorrect && firstWrong === "") firstWrong = id;
     }
 
-//     // Stop here if anything is wrong
-//     if (firstWrong !== "") {
-//         success.textContent = "";
-//         document.getElementById(firstWrong).focus();
-//         return;
-//     }
+    // Stop here if anything is wrong
+    if (firstWrong !== "") {
+        success.textContent = "";
+        document.getElementById(firstWrong).focus();
+        return;
+    }
 
 //     // Everything is correct. The password is not shown or saved anywhere.
 //     const person = {
