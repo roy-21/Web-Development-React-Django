@@ -154,9 +154,9 @@ function createCard(person) {
         people = people.filter(function (p) {
             return p !== person;
         });
-//         savePeople();
-//         showPeople();
-//     });
+        savePeople();
+        showPeople();
+    });
 //     card.append(removeButton);
 
 //     return card;
