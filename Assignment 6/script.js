@@ -140,10 +140,10 @@ function createCard(person) {
 
     const lines = [person.email, person.phone, getAge(person.dob) + " years, " + person.gender];
     for (const line of lines) {
-//         const p = document.createElement("p");
-//         p.textContent = line;
-//         card.append(p);
-//     }
+        const p = document.createElement("p");
+        p.textContent = line;
+        card.append(p);
+    }
 
 //     const removeButton = document.createElement("button");
 //     removeButton.type = "button";
