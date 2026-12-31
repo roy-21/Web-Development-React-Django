@@ -162,12 +162,12 @@ function createCard(person) {
     return card;
 }
 
-// // Clears the list and makes all the cards again from the array
-// function showPeople() {
-//     list.textContent = "";
-//     for (const person of people) {
-//         list.append(createCard(person));
-//     }
+// Clears the list and makes all the cards again from the array
+function showPeople() {
+    list.textContent = "";
+    for (const person of people) {
+        list.append(createCard(person));
+    }
 
 //     document.getElementById("count").textContent = people.length;
 //     peopleSection.hidden = people.length === 0;
