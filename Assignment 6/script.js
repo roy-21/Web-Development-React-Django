@@ -100,8 +100,8 @@ function validateField(id) {
 
     document.getElementById(id + "Error").textContent = message;
     input.classList.toggle("invalid", message !== "");
-//     input.classList.toggle("valid", message === "");
-//     input.setAttribute("aria-invalid", message !== "");
+    input.classList.toggle("valid", message === "");
+    input.setAttribute("aria-invalid", message !== "");
 
 //     return message === "";
 // }
