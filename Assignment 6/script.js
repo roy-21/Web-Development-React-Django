@@ -173,11 +173,11 @@ function showPeople() {
     peopleSection.hidden = people.length === 0;
 }
 
-// // ---------- 5. Show and hide the passwords ----------
+// ---------- 5. Show and hide the passwords ----------
 
-// function setPasswordType(type) {
-//     document.getElementById("password").type = type;
-//     document.getElementById("confirm").type = type;
+function setPasswordType(type) {
+    document.getElementById("password").type = type;
+    document.getElementById("confirm").type = type;
 
 //     const isHidden = type === "password";
 //     showButton.textContent = isHidden ? "Show" : "Hide";
