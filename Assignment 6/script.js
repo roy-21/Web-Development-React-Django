@@ -255,7 +255,7 @@ form.addEventListener("submit", function (event) {
     updateLiveCard();
 });
 
-// // When the page opens: show the saved people, and update the live card
-// // because the browser may keep old values after a refresh
-// showPeople();
-// updateLiveCard();
+// When the page opens: show the saved people, and update the live card
+// because the browser may keep old values after a refresh
+showPeople();
+updateLiveCard();
