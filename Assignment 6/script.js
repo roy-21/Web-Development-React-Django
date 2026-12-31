@@ -157,10 +157,10 @@ function createCard(person) {
         savePeople();
         showPeople();
     });
-//     card.append(removeButton);
+    card.append(removeButton);
 
-//     return card;
-// }
+    return card;
+}
 
 // // Clears the list and makes all the cards again from the array
 // function showPeople() {
