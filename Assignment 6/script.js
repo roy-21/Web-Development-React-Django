@@ -138,8 +138,8 @@ function createCard(person) {
     title.textContent = person.name;
     card.append(title);
 
-//     const lines = [person.email, person.phone, getAge(person.dob) + " years, " + person.gender];
-//     for (const line of lines) {
+    const lines = [person.email, person.phone, getAge(person.dob) + " years, " + person.gender];
+    for (const line of lines) {
 //         const p = document.createElement("p");
 //         p.textContent = line;
 //         card.append(p);
