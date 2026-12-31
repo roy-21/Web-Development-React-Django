@@ -112,8 +112,8 @@ function updateLiveCard() {
     const name = getValue("name");
     const info = [];
 
-//     if (checkDob(getValue("dob")) === "") info.push(getAge(getValue("dob")) + " years");
-//     if (getValue("gender") !== "") info.push(getValue("gender"));
+    if (checkDob(getValue("dob")) === "") info.push(getAge(getValue("dob")) + " years");
+    if (getValue("gender") !== "") info.push(getValue("gender"));
 
 //     document.getElementById("liveLetter").textContent = name === "" ? "?" : name[0].toUpperCase();
 //     document.getElementById("liveName").textContent = name || "Your name";
