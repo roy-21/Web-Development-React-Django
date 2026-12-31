@@ -106,11 +106,11 @@ function validateField(id) {
     return message === "";
 }
 
-// // ---------- 3. Live card ----------
+// ---------- 3. Live card ----------
 
-// function updateLiveCard() {
-//     const name = getValue("name");
-//     const info = [];
+function updateLiveCard() {
+    const name = getValue("name");
+    const info = [];
 
 //     if (checkDob(getValue("dob")) === "") info.push(getAge(getValue("dob")) + " years");
 //     if (getValue("gender") !== "") info.push(getValue("gender"));
