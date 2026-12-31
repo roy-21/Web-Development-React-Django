@@ -179,10 +179,10 @@ function setPasswordType(type) {
     document.getElementById("password").type = type;
     document.getElementById("confirm").type = type;
 
-//     const isHidden = type === "password";
-//     showButton.textContent = isHidden ? "Show" : "Hide";
-//     showButton.setAttribute("aria-label", isHidden ? "Show passwords" : "Hide passwords");
-// }
+    const isHidden = type === "password";
+    showButton.textContent = isHidden ? "Show" : "Hide";
+    showButton.setAttribute("aria-label", isHidden ? "Show passwords" : "Hide passwords");
+}
 
 // showButton.addEventListener("click", function () {
 //     const isHidden = document.getElementById("password").type === "password";
