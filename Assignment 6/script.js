@@ -147,9 +147,9 @@ function createCard(person) {
 
     const removeButton = document.createElement("button");
     removeButton.type = "button";
-//     removeButton.textContent = "Remove";
-//     removeButton.setAttribute("aria-label", "Remove " + person.name);
-//     removeButton.addEventListener("click", function () {
+    removeButton.textContent = "Remove";
+    removeButton.setAttribute("aria-label", "Remove " + person.name);
+    removeButton.addEventListener("click", function () {
 //         // Keep everyone except this person
 //         people = people.filter(function (p) {
 //             return p !== person;
