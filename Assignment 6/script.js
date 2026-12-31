@@ -150,10 +150,10 @@ function createCard(person) {
     removeButton.textContent = "Remove";
     removeButton.setAttribute("aria-label", "Remove " + person.name);
     removeButton.addEventListener("click", function () {
-//         // Keep everyone except this person
-//         people = people.filter(function (p) {
-//             return p !== person;
-//         });
+        // Keep everyone except this person
+        people = people.filter(function (p) {
+            return p !== person;
+        });
 //         savePeople();
 //         showPeople();
 //     });
