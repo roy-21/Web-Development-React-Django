@@ -238,11 +238,11 @@ form.addEventListener("submit", function (event) {
         gender: getValue("gender")
     };
 
-//     console.log("Form data:", person);
-//     people.unshift(person); // put the new person first
-//     savePeople();
-//     showPeople();
-//     success.textContent = "Thank you, " + person.name + "! Your form was submitted.";
+    console.log("Form data:", person);
+    people.unshift(person); // put the new person first
+    savePeople();
+    showPeople();
+    success.textContent = "Thank you, " + person.name + "! Your form was submitted.";
 
 //     // Make the form empty again
 //     form.reset();
