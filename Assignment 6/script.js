@@ -189,10 +189,10 @@ showButton.addEventListener("click", function () {
     setPasswordType(isHidden ? "text" : "password");
 });
 
-// // ---------- 6. Events ----------
+// ---------- 6. Events ----------
 
-// for (const id in checks) {
-//     const input = document.getElementById(id);
+for (const id in checks) {
+    const input = document.getElementById(id);
 
 //     // While typing: update the card, and check again if the field was already checked
 //     input.addEventListener("input", function () {
