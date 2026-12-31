@@ -103,8 +103,8 @@ function validateField(id) {
     input.classList.toggle("valid", message === "");
     input.setAttribute("aria-invalid", message !== "");
 
-//     return message === "";
-// }
+    return message === "";
+}
 
 // // ---------- 3. Live card ----------
 
