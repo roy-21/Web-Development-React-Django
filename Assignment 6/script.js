@@ -215,12 +215,12 @@ form.addEventListener("submit", function (event) {
     // Stop the page from reloading
     event.preventDefault();
 
-//     // Check every field and remember the first wrong one
-//     let firstWrong = "";
-//     for (const id in checks) {
-//         const isCorrect = validateField(id);
-//         if (!isCorrect && firstWrong === "") firstWrong = id;
-//     }
+    // Check every field and remember the first wrong one
+    let firstWrong = "";
+    for (const id in checks) {
+        const isCorrect = validateField(id);
+        if (!isCorrect && firstWrong === "") firstWrong = id;
+    }
 
 //     // Stop here if anything is wrong
 //     if (firstWrong !== "") {
