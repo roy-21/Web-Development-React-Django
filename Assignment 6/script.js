@@ -229,14 +229,14 @@ form.addEventListener("submit", function (event) {
         return;
     }
 
-//     // Everything is correct. The password is not shown or saved anywhere.
-//     const person = {
-//         name: getValue("name"),
-//         email: getValue("email"),
-//         phone: getValue("phone"),
-//         dob: getValue("dob"),
-//         gender: getValue("gender")
-//     };
+    // Everything is correct. The password is not shown or saved anywhere.
+    const person = {
+        name: getValue("name"),
+        email: getValue("email"),
+        phone: getValue("phone"),
+        dob: getValue("dob"),
+        gender: getValue("gender")
+    };
 
 //     console.log("Form data:", person);
 //     people.unshift(person); // put the new person first
