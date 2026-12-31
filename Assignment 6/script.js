@@ -194,10 +194,10 @@ showButton.addEventListener("click", function () {
 for (const id in checks) {
     const input = document.getElementById(id);
 
-//     // While typing: update the card, and check again if the field was already checked
-//     input.addEventListener("input", function () {
-//         success.textContent = "";
-//         updateLiveCard();
+    // While typing: update the card, and check again if the field was already checked
+    input.addEventListener("input", function () {
+        success.textContent = "";
+        updateLiveCard();
 
 //         if (input.hasAttribute("aria-invalid")) validateField(id);
 
