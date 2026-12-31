@@ -205,11 +205,11 @@ for (const id in checks) {
         if (id === "password" && getValue("confirm") !== "") validateField("confirm");
     });
 
-//     // When the user leaves the field: check it, but only if something was typed
-//     input.addEventListener("blur", function () {
-//         if (getValue(id) !== "") validateField(id);
-//     });
-// }
+    // When the user leaves the field: check it, but only if something was typed
+    input.addEventListener("blur", function () {
+        if (getValue(id) !== "") validateField(id);
+    });
+}
 
 // form.addEventListener("submit", function (event) {
 //     // Stop the page from reloading
