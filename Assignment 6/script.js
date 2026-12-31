@@ -131,8 +131,8 @@ function savePeople() {
 
 // Makes the card of one person
 function createCard(person) {
-//     const card = document.createElement("article");
-//     card.className = "person";
+    const card = document.createElement("article");
+    card.className = "person";
 
 //     const title = document.createElement("h3");
 //     title.textContent = person.name;
