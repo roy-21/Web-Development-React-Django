@@ -134,9 +134,9 @@ function createCard(person) {
     const card = document.createElement("article");
     card.className = "person";
 
-//     const title = document.createElement("h3");
-//     title.textContent = person.name;
-//     card.append(title);
+    const title = document.createElement("h3");
+    title.textContent = person.name;
+    card.append(title);
 
 //     const lines = [person.email, person.phone, getAge(person.dob) + " years, " + person.gender];
 //     for (const line of lines) {
