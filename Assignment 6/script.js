@@ -115,12 +115,12 @@ function updateLiveCard() {
     if (checkDob(getValue("dob")) === "") info.push(getAge(getValue("dob")) + " years");
     if (getValue("gender") !== "") info.push(getValue("gender"));
 
-//     document.getElementById("liveLetter").textContent = name === "" ? "?" : name[0].toUpperCase();
-//     document.getElementById("liveName").textContent = name || "Your name";
-//     document.getElementById("liveEmail").textContent = getValue("email") || "Your email";
-//     document.getElementById("livePhone").textContent = getValue("phone") || "Your phone";
-//     document.getElementById("liveInfo").textContent = info.join(", ") || "Age and gender";
-// }
+    document.getElementById("liveLetter").textContent = name === "" ? "?" : name[0].toUpperCase();
+    document.getElementById("liveName").textContent = name || "Your name";
+    document.getElementById("liveEmail").textContent = getValue("email") || "Your email";
+    document.getElementById("livePhone").textContent = getValue("phone") || "Your phone";
+    document.getElementById("liveInfo").textContent = info.join(", ") || "Age and gender";
+}
 
 // // ---------- 4. Registered people ----------
 
