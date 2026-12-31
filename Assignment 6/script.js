@@ -145,8 +145,8 @@ function createCard(person) {
         card.append(p);
     }
 
-//     const removeButton = document.createElement("button");
-//     removeButton.type = "button";
+    const removeButton = document.createElement("button");
+    removeButton.type = "button";
 //     removeButton.textContent = "Remove";
 //     removeButton.setAttribute("aria-label", "Remove " + person.name);
 //     removeButton.addEventListener("click", function () {
