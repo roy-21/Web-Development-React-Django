@@ -129,8 +129,8 @@ function savePeople() {
     localStorage.setItem("registeredPeople", JSON.stringify(people));
 }
 
-// // Makes the card of one person
-// function createCard(person) {
+// Makes the card of one person
+function createCard(person) {
 //     const card = document.createElement("article");
 //     card.className = "person";
 
