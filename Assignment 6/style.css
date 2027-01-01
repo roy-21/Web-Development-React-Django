@@ -71,3 +71,15 @@ h1 {
     border-radius: 8px;
     overflow-wrap: anywhere;
 }
+
+/* live card */
+
+.live-card {
+    /* the space below the card keeps the boat visible */
+    margin: 30px 0 180px;
+    padding: 24px;
+    color: #02291e;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
