@@ -160,3 +160,11 @@ select:focus {
     font-size: 14px;
     color: #c0182c;
 }
+
+button {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
