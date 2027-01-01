@@ -191,3 +191,9 @@ button:focus-visible {
     font-weight: bold;
     color: #00543e;
 }
+/* registered people */
+
+.people {
+    max-width: 940px;
+    margin: 40px auto 0;
+}
