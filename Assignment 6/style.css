@@ -12,3 +12,14 @@ body {
     color: #02291e;
     background-color: #eef4f1;
 }
+
+/* two sides */
+
+.page {
+    display: flex;
+    max-width: 940px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
