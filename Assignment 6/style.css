@@ -3,3 +3,12 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    padding: 40px 20px;
+    font-family: "Segoe UI", "Nirmala UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #02291e;
+    background-color: #eef4f1;
+}
