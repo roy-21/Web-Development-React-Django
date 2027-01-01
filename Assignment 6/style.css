@@ -23,3 +23,16 @@ body {
     border-radius: 10px;
     overflow: hidden;
 }
+.side {
+    width: 38%;
+    padding: 40px 30px;
+    color: #fff;
+    background-color: #00543e;
+    /* a see-through green layer on top of the picture keeps the text easy to read */
+    background-image:
+        linear-gradient(rgba(0, 56, 41, 0.9), rgba(0, 56, 41, 0.65) 30%, rgba(0, 56, 41, 0.1) 65%),
+        url("images/ratargul.jpg");
+    /* first value is for the green layer, second is for the picture */
+    background-size: cover, auto 120%;
+    background-position: center, 63% top;
+}
