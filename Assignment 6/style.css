@@ -149,3 +149,14 @@ select:focus {
     background-color: #e3efea;
     border: none;
 }
+
+#showButton:hover {
+    background-color: #cfe3db;
+}
+
+.error {
+    min-height: 24px;
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: #c0182c;
+}
