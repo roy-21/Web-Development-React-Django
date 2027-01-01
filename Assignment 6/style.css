@@ -115,3 +115,7 @@ select:focus {
     outline: 3px solid #a9d3c5;
     border-color: #00543e;
 }
+/* JavaScript adds these two classes */
+.invalid {
+    border-color: #c0182c;
+}
