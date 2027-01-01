@@ -137,3 +137,15 @@ select:focus {
 .password-box input::-ms-reveal {
     display: none;
 }
+
+#showButton {
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    height: 34px;
+    padding: 0 10px;
+    font-size: 14px;
+    color: #00543e;
+    background-color: #e3efea;
+    border: none;
+}
