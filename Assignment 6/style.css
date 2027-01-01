@@ -93,3 +93,7 @@ h1 {
     flex: 1;
     min-width: 0;
 }
+label {
+    display: block;
+    font-weight: bold;
+}
