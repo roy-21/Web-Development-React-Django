@@ -211,3 +211,12 @@ button:focus-visible {
     border-radius: 8px;
     overflow-wrap: anywhere;
 }
+
+.person button {
+    margin-top: 12px;
+    padding: 6px 14px;
+    font-size: 14px;
+    color: #c0182c;
+    background-color: #fff;
+    border: 1px solid #c0182c;
+}
