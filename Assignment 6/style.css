@@ -23,6 +23,7 @@ body {
     border-radius: 10px;
     overflow: hidden;
 }
+
 .side {
     width: 38%;
     padding: 40px 30px;
@@ -35,4 +36,15 @@ body {
     /* first value is for the green layer, second is for the picture */
     background-size: cover, auto 120%;
     background-position: center, 63% top;
+}
+
+form {
+    width: 62%;
+    padding: 40px 30px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+    line-height: 1.2;
 }
