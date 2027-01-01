@@ -110,3 +110,8 @@ select {
     border: 1px solid #7d918a;
     border-radius: 6px;
 }
+input:focus,
+select:focus {
+    outline: 3px solid #a9d3c5;
+    border-color: #00543e;
+}
