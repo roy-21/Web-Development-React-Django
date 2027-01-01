@@ -220,3 +220,26 @@ button:focus-visible {
     background-color: #fff;
     border: 1px solid #c0182c;
 }
+
+.person button:hover {
+    color: #fff;
+    background-color: #c0182c;
+}
+
+/* mobile */
+
+@media (max-width: 700px) {
+    body {
+        padding: 16px;
+    }
+
+    .page {
+        flex-direction: column;
+    }
+
+    .side,
+    form {
+        width: 100%;
+        padding: 26px 20px;
+    }
+}
