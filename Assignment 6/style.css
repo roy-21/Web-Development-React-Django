@@ -128,3 +128,12 @@ select:focus {
 .password-box {
     position: relative;
 }
+
+.password-box input {
+    padding-right: 66px;
+}
+
+/* Edge has its own eye icon, hide it because we have our own button */
+.password-box input::-ms-reveal {
+    display: none;
+}
