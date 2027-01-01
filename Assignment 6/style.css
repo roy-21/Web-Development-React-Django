@@ -119,3 +119,12 @@ select:focus {
 .invalid {
     border-color: #c0182c;
 }
+.valid {
+    border-color: #00805e;
+}
+
+/* Show button inside the password field */
+
+.password-box {
+    position: relative;
+}
