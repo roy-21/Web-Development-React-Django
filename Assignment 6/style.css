@@ -243,3 +243,9 @@ button:focus-visible {
         padding: 26px 20px;
     }
 }
+@media (max-width: 480px) {
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
